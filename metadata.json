@@ -1,0 +1,6 @@
+{
+  "name": "idea_vault",
+  "description": "A cloud-based digital notebook for capturing and organizing ideas with Supabase persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
